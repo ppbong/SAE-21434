@@ -1,0 +1,29 @@
+{
+  "name": "@ppbong/sae-21434",
+  "version": "1.0.0",
+  "description": "the library based ISO/SAE-21434 standard",
+  "homepage": "https://github.com/ppbong/sae-21434#readme",
+  "bugs": {
+    "url": "https://github.com/ppbong/sae-21434/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ppbong/sae-21434.git"
+  },
+  "license": "MIT",
+  "author": "ppbong",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "keywords": [
+    "ISO/SAE-21434",
+    "TARA",
+    "CVSS"
+  ]
+}
