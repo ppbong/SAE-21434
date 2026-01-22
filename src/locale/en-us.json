@@ -1,0 +1,15 @@
+{
+    "rasic": {
+        "R": "responsible",
+        "A": "accountable",
+        "S": "supporting",
+        "I": "informed",
+        "C": "consulted"
+    },
+    "confidentialityLevel": {
+        "highly": "highly confidential",
+        "confidential": "confidential",
+        "third-party": "confidential with third parties",
+        "public": "public"
+    }
+}

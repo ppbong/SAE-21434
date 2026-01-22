@@ -1,0 +1,15 @@
+{
+    "rasic": {
+        "R": "负责",
+        "A": " 追责",
+        "S": " 支持",
+        "I": " 知情",
+        "C": " 咨询"
+    },
+    "confidentialityLevel": {
+        "highly": "高度保密",
+        "confidential": "保密",
+        "third-party": "保密并与第三方共享",
+        "public": "公开"
+    }
+}
