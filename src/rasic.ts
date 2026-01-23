@@ -18,11 +18,11 @@ export type RasicShortType = 'R' | 'A' | 'S' | 'I' | 'C'
  * @property {boolean} C - 咨询
  */
 export interface Rasic {
-  R: boolean
-  A: boolean
-  S: boolean
-  I: boolean
-  C: boolean
+    R: boolean
+    A: boolean
+    S: boolean
+    I: boolean
+    C: boolean
 }
 
 /**

@@ -166,9 +166,9 @@ export interface Cvss3BaseMetrics {
  * CVSS 3.0 Base Metrics
  */
 export interface Cvss30BaseMetrics extends Omit<Cvss3BaseMetrics, 'confidentiality' | 'integrity' | 'availability'> {
-  confidentialityImpact: Cvss3ImpactMetricValues
-  integrityImpact: Cvss3ImpactMetricValues
-  availabilityImpact: Cvss3ImpactMetricValues
+    confidentialityImpact: Cvss3ImpactMetricValues
+    integrityImpact: Cvss3ImpactMetricValues
+    availabilityImpact: Cvss3ImpactMetricValues
 }
 
 /**
@@ -317,104 +317,104 @@ export interface Cvss3Score {
  * CVSS 3.x Attack Vector Scores
  */
 const ATTACK_VECTOR_SCORES = {
-  N: 0.85,
-  A: 0.62,
-  L: 0.55,
-  P: 0.2
+    N: 0.85,
+    A: 0.62,
+    L: 0.55,
+    P: 0.27
 }
 
 /**
  * CVSS 3.x Attack Complexity Scores
  */
 const ATTACK_COMPLEXITY_SCORES = {
-  L: 0.77,
-  H: 0.44
+    L: 0.77,
+    H: 0.44
 }
 
 /**
  * CVSS 3.x Privileges Required Scores
  */
 const PRIVILEGES_REQUIRED_SCORES = {
-  N: {
-    U: 0.85,
-    C: 0.85
-  },
-  L: {
-    U: 0.62,
-    C: 0.68
-  },
-  H: {
-    U: 0.27,
-    C: 0.5
-  }
+    N: {
+        U: 0.85,
+        C: 0.85
+    },
+    L: {
+        U: 0.62,
+        C: 0.68
+    },
+    H: {
+        U: 0.27,
+        C: 0.5
+    }
 }
 
 /**
  * CVSS 3.x User Interaction Scores
  */
 const USER_INTERACTION_SCORES = {
-  N: 0.85,
-  R: 0.62
+    N: 0.85,
+    R: 0.62
 }
 
 /**
  * CVSS 3.x Scope Scores
  */
 const SCOPE_SCORES = {
-  U: false,
-  C: true
+    U: false,
+    C: true
 }
 
 /**
  * CVSS 3.x Impact Scores
  */
 const IMPACT_SCORES = {
-  N: 0.0,
-  L: 0.22,
-  M: 0.56,
-  H: 0.91
+    N: 0.0,
+    L: 0.22,
+    M: 0.56,
+    H: 0.91
 }
 
 /**
  * CVSS 3.x Exploit Code Maturity Scores
  */
 const EXPLOIT_CODE_MATURITY_SCORES = {
-  X: 1.0,
-  U: 0.91,
-  P: 0.94,
-  F: 0.97,
-  H: 1.0
+    X: 1.0,
+    U: 0.91,
+    P: 0.94,
+    F: 0.97,
+    H: 1.0
 }
 
 /**
  * CVSS 3.x Remediation Level Scores
  */
 const REMEDIATION_LEVEL_SCORES = {
-  X: 1.0,
-  O: 0.95,
-  T: 0.96,
-  W: 0.97,
-  U: 1.0
+    X: 1.0,
+    O: 0.95,
+    T: 0.96,
+    W: 0.97,
+    U: 1.0
 }
 
 /**
  * CVSS 3.x Report Confidence Scores
  */
 const REPORT_CONFIDENCE_SCORES = {
-  X: 1.0,
-  U: 0.92,
-  R: 0.96,
-  C: 1.0
+    X: 1.0,
+    U: 0.92,
+    R: 0.96,
+    C: 1.0
 }
 
 /**
  * CVSS 3.x Requirement Scores
  */
 const REQUIREMENT_SCORES = {
-  X: 1.0,
-  L: 0.5,
-  M: 1.0,
-  H: 1.5
+    X: 1.0,
+    L: 0.5,
+    M: 1.0,
+    H: 1.5
 }
 
 /**
@@ -424,8 +424,8 @@ const REQUIREMENT_SCORES = {
  * @returns {boolean} True if the metric pairs are missing any of the required metrics, false otherwise
  */
 const isMissingRequiredMetrics = (metricPairs: string[], requiredMetrics: string[]): boolean => {
-  const metricNames = metricPairs.map(metricPair => metricPair.split(':')[0])
-  return requiredMetrics.some(requiredMetric => !metricNames.includes(requiredMetric))
+    const metricNames = metricPairs.map(metricPair => metricPair.split(':')[0])
+    return requiredMetrics.some(requiredMetric => !metricNames.includes(requiredMetric))
 }
 
 /**
@@ -436,8 +436,8 @@ const isMissingRequiredMetrics = (metricPairs: string[], requiredMetrics: string
  * @returns {string} The value of the metric, or the default value if the metric is not found
  */
 const extractMetricsValue = (metricPairs: string[], metricName: string, defaultValue?: string): string => {
-  const matchKey = metricName + ':'
-  return metricPairs.find(metricPair => metricPair.startsWith(matchKey))?.split(':')[1] || defaultValue || ''
+    const matchKey = metricName + ':'
+    return metricPairs.find(metricPair => metricPair.startsWith(matchKey))?.split(':')[1] || defaultValue || ''
 }
 
 /**
@@ -448,10 +448,10 @@ const extractMetricsValue = (metricPairs: string[], metricName: string, defaultV
  * @property {Cvss3EnvironmentalMetrics} environmentalMetrics The CVSS environmental metrics
  */
 export interface ParseVectorStringResult {
-  version: Cvss3Version
-  baseMetrics: Cvss3BaseMetrics
-  temporalMetrics: Cvss3TemporalMetrics
-  environmentalMetrics: Cvss3EnvironmentalMetrics
+    version: Cvss3Version
+    baseMetrics: Cvss3BaseMetrics
+    temporalMetrics: Cvss3TemporalMetrics
+    environmentalMetrics: Cvss3EnvironmentalMetrics
 }
 
 /**
@@ -461,59 +461,59 @@ export interface ParseVectorStringResult {
  * @throws {Error} If the vector string is invalid or missing required metrics
  */
 export const parseVectorString = (vectorString: string): ParseVectorStringResult => {
-  const vectorRegex = /^CVSS:([0-9]\.[0-9])\/(.*)$/
-  const match = vectorString.match(vectorRegex)
+    const vectorRegex = /^CVSS:([0-9]\.[0-9])\/(.*)$/
+    const match = vectorString.match(vectorRegex)
 
-  if (!match) {
-    throw new Error('Invalid CVSS vector string format')
-  }
+    if (!match) {
+        throw new Error('Invalid CVSS vector string format')
+    }
 
-  const version = match[1] as Cvss3Version
-  const metricsString = match[2]
-  const metricsPairs = metricsString?.split('/') || []
+    const version = match[1] as Cvss3Version
+    const metricsString = match[2]
+    const metricsPairs = metricsString?.split('/') || []
 
-  const requiredMetrics = ['AV', 'AC', 'PR', 'UI', 'S', 'C', 'I', 'A']
-  if (isMissingRequiredMetrics(metricsPairs, requiredMetrics)) {
-    throw new Error('Missing required CVSS base metrics')
-  }
+    const requiredMetrics = ['AV', 'AC', 'PR', 'UI', 'S', 'C', 'I', 'A']
+    if (isMissingRequiredMetrics(metricsPairs, requiredMetrics)) {
+        throw new Error('Missing required CVSS base metrics')
+    }
 
-  const baseMetrics: Cvss3BaseMetrics = {
-    attackVector: extractMetricsValue(metricsPairs, 'AV') as Cvss3AttackVectorMetricValues,
-    attackComplexity: extractMetricsValue(metricsPairs, 'AC') as Cvss3AttackComplexityMetricValues,
-    privilegesRequired: extractMetricsValue(metricsPairs, 'PR') as Cvss3PrivilegesRequiredMetricValues,
-    userInteraction: extractMetricsValue(metricsPairs, 'UI') as Cvss3UserInteractionMetricValues,
-    scope: extractMetricsValue(metricsPairs, 'S') as Cvss3ScopeMetricValues,
-    confidentiality: extractMetricsValue(metricsPairs, 'C') as Cvss3ImpactMetricValues,
-    integrity: extractMetricsValue(metricsPairs, 'I') as Cvss3ImpactMetricValues,
-    availability: extractMetricsValue(metricsPairs, 'A') as Cvss3ImpactMetricValues
-  }
+    const baseMetrics: Cvss3BaseMetrics = {
+        attackVector: extractMetricsValue(metricsPairs, 'AV') as Cvss3AttackVectorMetricValues,
+        attackComplexity: extractMetricsValue(metricsPairs, 'AC') as Cvss3AttackComplexityMetricValues,
+        privilegesRequired: extractMetricsValue(metricsPairs, 'PR') as Cvss3PrivilegesRequiredMetricValues,
+        userInteraction: extractMetricsValue(metricsPairs, 'UI') as Cvss3UserInteractionMetricValues,
+        scope: extractMetricsValue(metricsPairs, 'S') as Cvss3ScopeMetricValues,
+        confidentiality: extractMetricsValue(metricsPairs, 'C') as Cvss3ImpactMetricValues,
+        integrity: extractMetricsValue(metricsPairs, 'I') as Cvss3ImpactMetricValues,
+        availability: extractMetricsValue(metricsPairs, 'A') as Cvss3ImpactMetricValues
+    }
 
-  const temporalMetrics: Cvss3TemporalMetrics = {
-    exploitCodeMaturity: extractMetricsValue(metricsPairs, 'E', 'X') as Cvss3ExploitCodeMaturityMetricValues,
-    remediationLevel: extractMetricsValue(metricsPairs, 'RL', 'X') as Cvss3RemediationLevelMetricValues,
-    reportConfidence: extractMetricsValue(metricsPairs, 'RC', 'X') as Cvss3ReportConfidenceMetricValues
-  }
+    const temporalMetrics: Cvss3TemporalMetrics = {
+        exploitCodeMaturity: extractMetricsValue(metricsPairs, 'E', 'X') as Cvss3ExploitCodeMaturityMetricValues,
+        remediationLevel: extractMetricsValue(metricsPairs, 'RL', 'X') as Cvss3RemediationLevelMetricValues,
+        reportConfidence: extractMetricsValue(metricsPairs, 'RC', 'X') as Cvss3ReportConfidenceMetricValues
+    }
 
-  const environmentalMetrics: Cvss3EnvironmentalMetrics = {
-    confidentialityRequirement: extractMetricsValue(metricsPairs, 'CR', 'X') as Cvss3RequirementMetricValues,
-    integrityRequirement: extractMetricsValue(metricsPairs, 'IR', 'X') as Cvss3RequirementMetricValues,
-    availabilityRequirement: extractMetricsValue(metricsPairs, 'AR', 'X') as Cvss3RequirementMetricValues,
-    modifiedAttackVector: extractMetricsValue(metricsPairs, 'MAV', baseMetrics.attackVector) as Cvss3AttackVectorMetricValues,
-    modifiedAttackComplexity: extractMetricsValue(metricsPairs, 'MAC', baseMetrics.attackComplexity) as Cvss3AttackComplexityMetricValues,
-    modifiedPrivilegesRequired: extractMetricsValue(metricsPairs, 'MPR', baseMetrics.privilegesRequired) as Cvss3PrivilegesRequiredMetricValues,
-    modifiedUserInteraction: extractMetricsValue(metricsPairs, 'MUI', baseMetrics.userInteraction) as Cvss3UserInteractionMetricValues,
-    modifiedScope: extractMetricsValue(metricsPairs, 'MS', baseMetrics.scope) as Cvss3ScopeMetricValues,
-    modifiedConfidentiality: extractMetricsValue(metricsPairs, 'MC', baseMetrics.confidentiality) as Cvss3ImpactMetricValues,
-    modifiedIntegrity: extractMetricsValue(metricsPairs, 'MI', baseMetrics.integrity) as Cvss3ImpactMetricValues,
-    modifiedAvailability: extractMetricsValue(metricsPairs, 'MA', baseMetrics.availability) as Cvss3ImpactMetricValues
-  }
+    const environmentalMetrics: Cvss3EnvironmentalMetrics = {
+        confidentialityRequirement: extractMetricsValue(metricsPairs, 'CR', 'X') as Cvss3RequirementMetricValues,
+        integrityRequirement: extractMetricsValue(metricsPairs, 'IR', 'X') as Cvss3RequirementMetricValues,
+        availabilityRequirement: extractMetricsValue(metricsPairs, 'AR', 'X') as Cvss3RequirementMetricValues,
+        modifiedAttackVector: extractMetricsValue(metricsPairs, 'MAV', baseMetrics.attackVector) as Cvss3AttackVectorMetricValues,
+        modifiedAttackComplexity: extractMetricsValue(metricsPairs, 'MAC', baseMetrics.attackComplexity) as Cvss3AttackComplexityMetricValues,
+        modifiedPrivilegesRequired: extractMetricsValue(metricsPairs, 'MPR', baseMetrics.privilegesRequired) as Cvss3PrivilegesRequiredMetricValues,
+        modifiedUserInteraction: extractMetricsValue(metricsPairs, 'MUI', baseMetrics.userInteraction) as Cvss3UserInteractionMetricValues,
+        modifiedScope: extractMetricsValue(metricsPairs, 'MS', baseMetrics.scope) as Cvss3ScopeMetricValues,
+        modifiedConfidentiality: extractMetricsValue(metricsPairs, 'MC', baseMetrics.confidentiality) as Cvss3ImpactMetricValues,
+        modifiedIntegrity: extractMetricsValue(metricsPairs, 'MI', baseMetrics.integrity) as Cvss3ImpactMetricValues,
+        modifiedAvailability: extractMetricsValue(metricsPairs, 'MA', baseMetrics.availability) as Cvss3ImpactMetricValues
+    }
 
-  return {
-    version,
-    baseMetrics,
-    temporalMetrics,
-    environmentalMetrics
-  }
+    return {
+        version,
+        baseMetrics,
+        temporalMetrics,
+        environmentalMetrics
+    }
 }
 
 /**
@@ -525,18 +525,18 @@ export const parseVectorString = (vectorString: string): ParseVectorStringResult
  * @returns {number} The CVSS impact score
  */
 export const calculateImpact = (confidentiality: string, integrity: string, availability: string, scope: string): number => {
-  const C = IMPACT_SCORES[confidentiality as keyof typeof IMPACT_SCORES]
-  const I = IMPACT_SCORES[integrity as keyof typeof IMPACT_SCORES]
-  const A = IMPACT_SCORES[availability as keyof typeof IMPACT_SCORES]
-  const isScopeChanged = SCOPE_SCORES[scope as keyof typeof SCOPE_SCORES]
-  
-  const impactSubScore = 1 - (1 - C) * (1 - I) * (1 - A)
+    const C = IMPACT_SCORES[confidentiality as keyof typeof IMPACT_SCORES]
+    const I = IMPACT_SCORES[integrity as keyof typeof IMPACT_SCORES]
+    const A = IMPACT_SCORES[availability as keyof typeof IMPACT_SCORES]
+    const isScopeChanged = SCOPE_SCORES[scope as keyof typeof SCOPE_SCORES]
 
-  if (isScopeChanged) {
-    return 7.52 * (impactSubScore - 0.029) - 3.25 * Math.pow(impactSubScore - 0.02, 15)
-  } else {
-    return 6.42 * impactSubScore
-  }
+    const impactSubScore = 1 - (1 - C) * (1 - I) * (1 - A)
+
+    if (isScopeChanged) {
+        return 7.52 * (impactSubScore - 0.029) - 3.25 * Math.pow(impactSubScore - 0.02, 15)
+    } else {
+        return 6.42 * impactSubScore
+    }
 }
 
 /**
@@ -549,24 +549,24 @@ export const calculateImpact = (confidentiality: string, integrity: string, avai
  * @returns {number} The CVSS exploitability score
  */
 export const calculateExploitability = (attackVector: string, attackComplexity: string, privilegesRequired: string, userInteraction: string, scope: string): number => {
-  const AV = ATTACK_VECTOR_SCORES[attackVector as keyof typeof ATTACK_VECTOR_SCORES]
-  const AC = ATTACK_COMPLEXITY_SCORES[attackComplexity as keyof typeof ATTACK_COMPLEXITY_SCORES]
-  const _PR = PRIVILEGES_REQUIRED_SCORES[privilegesRequired as keyof typeof PRIVILEGES_REQUIRED_SCORES]
-  const UI = USER_INTERACTION_SCORES[userInteraction as keyof typeof USER_INTERACTION_SCORES]
-  const isScopeChanged = SCOPE_SCORES[scope as keyof typeof SCOPE_SCORES]
+    const AV = ATTACK_VECTOR_SCORES[attackVector as keyof typeof ATTACK_VECTOR_SCORES]
+    const AC = ATTACK_COMPLEXITY_SCORES[attackComplexity as keyof typeof ATTACK_COMPLEXITY_SCORES]
+    const _PR = PRIVILEGES_REQUIRED_SCORES[privilegesRequired as keyof typeof PRIVILEGES_REQUIRED_SCORES]
+    const UI = USER_INTERACTION_SCORES[userInteraction as keyof typeof USER_INTERACTION_SCORES]
+    const isScopeChanged = SCOPE_SCORES[scope as keyof typeof SCOPE_SCORES]
 
-  const PR = isScopeChanged ? _PR.C : _PR.U
+    const PR = isScopeChanged ? _PR.C : _PR.U
 
-  return 8.22 * AV * AC * PR * UI
+    return 8.22 * AV * AC * PR * UI
 }
 
 /**
  * Round up the value to the nearest 0.1
- * @param {null} value The value to round up
+ * @param {number} value The value to round up
  * @returns {number} The rounded up value
  */
 export const roundUp = (value: number): number => {
-  return Math.ceil(value * 10) / 10
+    return Math.ceil(value * 10) / 10
 }
 
 /**
@@ -575,23 +575,23 @@ export const roundUp = (value: number): number => {
  * @returns {number} The CVSS base score
  */
 export const calculateBaseScore = (baseMetrics: Cvss3BaseMetrics): number => {
-  const { attackVector, attackComplexity, privilegesRequired, userInteraction, scope, confidentiality, integrity, availability } = baseMetrics
+    const { attackVector, attackComplexity, privilegesRequired, userInteraction, scope, confidentiality, integrity, availability } = baseMetrics
 
-  const impactScore = calculateImpact(confidentiality, integrity, availability, scope)
-  const exploitabilityScore = calculateExploitability(attackVector, attackComplexity, privilegesRequired, userInteraction, scope)
-  const isScopeChanged = SCOPE_SCORES[scope as keyof typeof SCOPE_SCORES]
+    const impactScore = calculateImpact(confidentiality, integrity, availability, scope)
+    const exploitabilityScore = calculateExploitability(attackVector, attackComplexity, privilegesRequired, userInteraction, scope)
+    const isScopeChanged = SCOPE_SCORES[scope as keyof typeof SCOPE_SCORES]
 
-  let baseScore = 0
+    let baseScore = 0
 
-  if (impactScore <= 0) {
-    baseScore = 0
-  } else if (isScopeChanged) {
-    baseScore = Math.min(1.08 * (exploitabilityScore + impactScore), 10.0)
-  } else {
-    baseScore = Math.min(exploitabilityScore + impactScore, 10.0)
-  }
+    if (impactScore <= 0) {
+        baseScore = 0
+    } else if (isScopeChanged) {
+        baseScore = Math.min(1.08 * (exploitabilityScore + impactScore), 10.0)
+    } else {
+        baseScore = Math.min(exploitabilityScore + impactScore, 10.0)
+    }
 
-  return roundUp(baseScore)
+    return roundUp(baseScore)
 }
 
 /**
@@ -601,15 +601,15 @@ export const calculateBaseScore = (baseMetrics: Cvss3BaseMetrics): number => {
  * @returns {number} The CVSS temporal score
  */
 export const calculateTemporalScore = (temporalMetrics: Cvss3TemporalMetrics, baseScore: number): number => {
-  const { exploitCodeMaturity, remediationLevel, reportConfidence } = temporalMetrics
+    const { exploitCodeMaturity, remediationLevel, reportConfidence } = temporalMetrics
 
-  const E = EXPLOIT_CODE_MATURITY_SCORES[exploitCodeMaturity as keyof typeof EXPLOIT_CODE_MATURITY_SCORES]
-  const RL = REMEDIATION_LEVEL_SCORES[remediationLevel as keyof typeof REMEDIATION_LEVEL_SCORES]
-  const RC = REPORT_CONFIDENCE_SCORES[reportConfidence as keyof typeof REPORT_CONFIDENCE_SCORES]
+    const E = EXPLOIT_CODE_MATURITY_SCORES[exploitCodeMaturity as keyof typeof EXPLOIT_CODE_MATURITY_SCORES]
+    const RL = REMEDIATION_LEVEL_SCORES[remediationLevel as keyof typeof REMEDIATION_LEVEL_SCORES]
+    const RC = REPORT_CONFIDENCE_SCORES[reportConfidence as keyof typeof REPORT_CONFIDENCE_SCORES]
 
-  const temporalScore = baseScore * E * RL * RC
+    const temporalScore = baseScore * E * RL * RC
 
-  return roundUp(temporalScore)
+    return roundUp(temporalScore)
 }
 
 /**
@@ -619,63 +619,59 @@ export const calculateTemporalScore = (temporalMetrics: Cvss3TemporalMetrics, ba
  * @param {Cvss3Version} version The CVSS version
  * @returns {number} The CVSS environmental score
  */
-export const calculateEnvironmentalScore = (
-  environmentalMetrics: Cvss3EnvironmentalMetrics,
-  temporalMetrics: Cvss3TemporalMetrics,
-  version: Cvss3Version
-): number => {
-  const { confidentialityRequirement, integrityRequirement, availabilityRequirement } = environmentalMetrics
-  const CR = REQUIREMENT_SCORES[confidentialityRequirement as keyof typeof REQUIREMENT_SCORES]
-  const IR = REQUIREMENT_SCORES[integrityRequirement as keyof typeof REQUIREMENT_SCORES]
-  const AR = REQUIREMENT_SCORES[availabilityRequirement as keyof typeof REQUIREMENT_SCORES]
+export const calculateEnvironmentalScore = (environmentalMetrics: Cvss3EnvironmentalMetrics, temporalMetrics: Cvss3TemporalMetrics, version: Cvss3Version): number => {
+    const { confidentialityRequirement, integrityRequirement, availabilityRequirement } = environmentalMetrics
+    const CR = REQUIREMENT_SCORES[confidentialityRequirement as keyof typeof REQUIREMENT_SCORES]
+    const IR = REQUIREMENT_SCORES[integrityRequirement as keyof typeof REQUIREMENT_SCORES]
+    const AR = REQUIREMENT_SCORES[availabilityRequirement as keyof typeof REQUIREMENT_SCORES]
 
-  const { modifiedConfidentiality, modifiedIntegrity, modifiedAvailability, modifiedScope } = environmentalMetrics
-  const C = IMPACT_SCORES[modifiedConfidentiality as keyof typeof IMPACT_SCORES]
-  const I = IMPACT_SCORES[modifiedIntegrity as keyof typeof IMPACT_SCORES]
-  const A = IMPACT_SCORES[modifiedAvailability as keyof typeof IMPACT_SCORES]
-  const isScopeChanged = SCOPE_SCORES[modifiedScope as keyof typeof SCOPE_SCORES]
+    const { modifiedConfidentiality, modifiedIntegrity, modifiedAvailability, modifiedScope } = environmentalMetrics
+    const C = IMPACT_SCORES[modifiedConfidentiality as keyof typeof IMPACT_SCORES]
+    const I = IMPACT_SCORES[modifiedIntegrity as keyof typeof IMPACT_SCORES]
+    const A = IMPACT_SCORES[modifiedAvailability as keyof typeof IMPACT_SCORES]
+    const isScopeChanged = SCOPE_SCORES[modifiedScope as keyof typeof SCOPE_SCORES]
 
-  const adjustedC = C * CR
-  const adjustedI = I * IR
-  const adjustedA = A * AR
-  const adjustedImpactScore = Math.min(1 - (1 - adjustedC) * (1 - adjustedI) * (1 - adjustedA), 0.915)
+    const adjustedC = C * CR
+    const adjustedI = I * IR
+    const adjustedA = A * AR
+    const adjustedImpactScore = Math.min(1 - (1 - adjustedC) * (1 - adjustedI) * (1 - adjustedA), 0.915)
 
-  let impactScore = 0
+    let impactScore = 0
 
-  if (isScopeChanged) {
-    if (version === '3.1') {
-      impactScore = 7.52 * (adjustedImpactScore - 0.029) - 3.25 * Math.pow(adjustedImpactScore * 0.9731 - 0.02, 13)
-    } else { // CVSS 3.0
-      impactScore = 7.52 * (adjustedImpactScore - 0.029) - 3.25 * Math.pow(adjustedImpactScore - 0.02, 15)
+    if (isScopeChanged) {
+        if (version === '3.1') {
+            impactScore = 7.52 * (adjustedImpactScore - 0.029) - 3.25 * Math.pow(adjustedImpactScore * 0.9731 - 0.02, 13)
+        } else { // CVSS 3.0
+            impactScore = 7.52 * (adjustedImpactScore - 0.029) - 3.25 * Math.pow(adjustedImpactScore - 0.02, 15)
+        }
+    } else {
+        impactScore = 6.42 * adjustedImpactScore
     }
-  } else {
-    impactScore = 6.42 * adjustedImpactScore
-  }
 
-  const { modifiedAttackVector, modifiedAttackComplexity, modifiedPrivilegesRequired, modifiedUserInteraction } = environmentalMetrics
+    const { modifiedAttackVector, modifiedAttackComplexity, modifiedPrivilegesRequired, modifiedUserInteraction } = environmentalMetrics
 
-  const exploitabilityScore = calculateExploitability(modifiedAttackVector, modifiedAttackComplexity, modifiedPrivilegesRequired, modifiedUserInteraction, modifiedScope)
+    const exploitabilityScore = calculateExploitability(modifiedAttackVector, modifiedAttackComplexity, modifiedPrivilegesRequired, modifiedUserInteraction, modifiedScope)
 
-  let environmentalScore = 0
+    let environmentalScore = 0
 
-  if (impactScore <= 0) {
-    environmentalScore = 0.0
-  } else if (isScopeChanged) {
-    environmentalScore = Math.min(1.08 * (exploitabilityScore + impactScore), 10.0)
-  } else {
-    environmentalScore = Math.min(exploitabilityScore + impactScore, 10.0)
-  }
+    if (impactScore <= 0) {
+        environmentalScore = 0.0
+    } else if (isScopeChanged) {
+        environmentalScore = Math.min(1.08 * (exploitabilityScore + impactScore), 10.0)
+    } else {
+        environmentalScore = Math.min(exploitabilityScore + impactScore, 10.0)
+    }
 
-  environmentalScore = roundUp(environmentalScore)
+    environmentalScore = roundUp(environmentalScore)
 
-  const { exploitCodeMaturity, remediationLevel, reportConfidence } = temporalMetrics
-  const E = EXPLOIT_CODE_MATURITY_SCORES[exploitCodeMaturity as keyof typeof EXPLOIT_CODE_MATURITY_SCORES]
-  const RL = REMEDIATION_LEVEL_SCORES[remediationLevel as keyof typeof REMEDIATION_LEVEL_SCORES]
-  const RC = REPORT_CONFIDENCE_SCORES[reportConfidence as keyof typeof REPORT_CONFIDENCE_SCORES]
+    const { exploitCodeMaturity, remediationLevel, reportConfidence } = temporalMetrics
+    const E = EXPLOIT_CODE_MATURITY_SCORES[exploitCodeMaturity as keyof typeof EXPLOIT_CODE_MATURITY_SCORES]
+    const RL = REMEDIATION_LEVEL_SCORES[remediationLevel as keyof typeof REMEDIATION_LEVEL_SCORES]
+    const RC = REPORT_CONFIDENCE_SCORES[reportConfidence as keyof typeof REPORT_CONFIDENCE_SCORES]
 
-  environmentalScore = environmentalScore * E * RL * RC
+    environmentalScore = environmentalScore * E * RL * RC
 
-  return roundUp(environmentalScore)
+    return roundUp(environmentalScore)
 }
 
 /**
@@ -684,17 +680,17 @@ export const calculateEnvironmentalScore = (
  * @returns {Cvss3Severity} The CVSS 3.x severity
  */
 export const getSeverity = (score: number): Cvss3Severity => {
-  if (score >= 9.0) {
-    return 'Critical'
-  } else if (score >= 7.0) {
-    return 'High'
-  } else if (score >= 4.0) {
-    return 'Medium'
-  } else if (score >= 0.1) {
-    return 'Low'
-  } else {
-    return 'None'
-  }
+    if (score >= 9.0) {
+        return 'Critical'
+    } else if (score >= 7.0) {
+        return 'High'
+    } else if (score >= 4.0) {
+        return 'Medium'
+    } else if (score >= 0.1) {
+        return 'Low'
+    } else {
+        return 'None'
+    }
 }
 
 /**
@@ -703,12 +699,12 @@ export const getSeverity = (score: number): Cvss3Severity => {
  * @returns {boolean} True if the vector string is valid, false otherwise
  */
 export const isValidVectorString = (vectorString: string): boolean => {
-  try {
-    parseVectorString(vectorString)
-    return true
-  } catch (error) {
-    return false
-  }
+    try {
+        parseVectorString(vectorString)
+        return true
+    } catch (error) {
+        return false
+    }
 }
 
 /**
@@ -717,44 +713,44 @@ export const isValidVectorString = (vectorString: string): boolean => {
  * @returns {Cvss3Score} The CVSS 3.x score
  */
 export const calculateScore = (vectorString: string): Cvss3Score => {
-  const parseVectorStringResult = parseVectorString(vectorString)
-  const { version, baseMetrics, temporalMetrics, environmentalMetrics } = parseVectorStringResult
+    const parseVectorStringResult = parseVectorString(vectorString)
+    const { version, baseMetrics, temporalMetrics, environmentalMetrics } = parseVectorStringResult
 
-  const baseScoreValue = calculateBaseScore(baseMetrics)
-  const temporalScoreValue = calculateTemporalScore(temporalMetrics, baseScoreValue)
-  const environmentalScoreValue = calculateEnvironmentalScore(environmentalMetrics, temporalMetrics, version)
+    const baseScoreValue = calculateBaseScore(baseMetrics)
+    const temporalScoreValue = calculateTemporalScore(temporalMetrics, baseScoreValue)
+    const environmentalScoreValue = calculateEnvironmentalScore(environmentalMetrics, temporalMetrics, version)
 
-  const baseScore : Cvss3BaseScore = {
-    value: baseScoreValue,
-    severity: getSeverity(baseScoreValue),
-    baseMetrics,
-    vectorString,
-  }
+    const baseScore : Cvss3BaseScore = {
+        value: baseScoreValue,
+        severity: getSeverity(baseScoreValue),
+        baseMetrics,
+        vectorString,
+    }
 
-  const temporalScore : Cvss3TemporalScore = {
-    value: temporalScoreValue,
-    severity: getSeverity(temporalScoreValue),
-    temporalMetrics,
-    vectorString,
-  }
+    const temporalScore : Cvss3TemporalScore = {
+        value: temporalScoreValue,
+        severity: getSeverity(temporalScoreValue),
+        temporalMetrics,
+        vectorString,
+    }
 
-  const environmentalScore : Cvss3EnvironmentalScore = {
-    value: environmentalScoreValue,
-    severity: getSeverity(environmentalScoreValue),
-    environmentalMetrics,
-    vectorString,
-  }
+    const environmentalScore : Cvss3EnvironmentalScore = {
+        value: environmentalScoreValue,
+        severity: getSeverity(environmentalScoreValue),
+        environmentalMetrics,
+        vectorString,
+    }
 
-  const overallScore = roundUp((baseScoreValue + temporalScoreValue + environmentalScoreValue) / 3)
-  const overallSeverity = getSeverity(overallScore)
+    const overallScore = roundUp((baseScoreValue + temporalScoreValue + environmentalScoreValue) / 3)
+    const overallSeverity = getSeverity(overallScore)
 
-  return {
-    version,
-    baseScore,
-    temporalScore,
-    environmentalScore,
-    overallScore,
-    overallSeverity,
-    vectorString,
-  }
+    return {
+        version,
+        baseScore,
+        temporalScore,
+        environmentalScore,
+        overallScore,
+        overallSeverity,
+        vectorString,
+    }
 }
