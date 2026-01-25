@@ -1,16 +1,7 @@
 import { Asset } from "./asset"
 import { AttackPath } from "./attack-path"
 import { Cvss3Score } from "./cvss"
-
-/**
- * 漏洞风险等级（Vulnerability Risk Level）
- * 
- * Low - 低风险
- * Medium - 中风险
- * High - 高风险
- * Critical - 危急风险
- */
-export type VulnerabilityRiskLevel = "Low" | "Medium" | "High" | "Critical"
+import { RiskLevel } from "./risk"
 
 /**
  * 弱点（Weakness）
@@ -38,7 +29,7 @@ export interface Weakness {
  * @property {string} code - 代码（例如：CVE-2020-001）
  * @property {string} description - 描述
  * @property {Weakness[]} weaknesses - 弱点列表
- * @property {VulnerabilityRiskLevel} vulnerabilityRiskLevel - 漏洞风险等级
+ * @property {RiskLevel} riskLevel - 风险等级
  * @property {string} recommendation - 建议
  */
 export interface Vulnerability {
@@ -46,6 +37,6 @@ export interface Vulnerability {
     code: string
     description: string
     weaknesses?: Weakness[]
-    vulnerabilityRiskLevel?: VulnerabilityRiskLevel
+    riskLevel?: RiskLevel
     recommendation?: string
 }

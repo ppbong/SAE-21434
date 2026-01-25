@@ -1,5 +1,5 @@
 /**
- * 网络安全阶段（Cybersecurity Phase）
+ * 网络安全生命周期阶段（Cybersecurity Lifecycle Phase）
  * 
  * Concept - 概念阶段
  * Design - 设计阶段
@@ -8,7 +8,7 @@
  * Maintenance - 维护阶段
  * Decommissioning - 退役阶段
  */
-export type CybersecurityPhase = 'Concept' | 'Design' | 'Development' | 'Operation' | 'Maintenance' | 'Decommissioning'
+export type CybersecurityLifecyclePhase = 'Concept' | 'Design' | 'Development' | 'Operation' | 'Maintenance' | 'Decommissioning'
 
 /**
  * 网络安全保障等级（Cybersecurity Assurance Level）
