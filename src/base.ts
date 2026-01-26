@@ -11,17 +11,6 @@
 export type CybersecurityLifecyclePhase = 'Concept' | 'Design' | 'Development' | 'Operation' | 'Maintenance' | 'Decommissioning'
 
 /**
- * 网络安全保障等级（Cybersecurity Assurance Level）
- * 
- * CAL4 - 高度保障
- * CAL3 - 中等保障
- * CAL2 - 基本保障
- * CAL1 - 最低保障
- * CAL0 - 无保障
- */
-export type CybersecurityAssuranceLevel = "CAL4" | "CAL3" | "CAL2" | "CAL1" | "CAL0"
-
-/**
  * 网络安全测试类别（Cybersecurity Testing Category）
  * 
  * Functional Testing - 功能测试

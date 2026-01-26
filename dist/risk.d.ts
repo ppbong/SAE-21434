@@ -4,6 +4,15 @@ import { DamageScenario } from "./damage";
 import { ThreatScenario } from "./threat";
 import { AttackPath } from "./attack-path";
 /**
+ * 风险等级（Risk Level）
+ *
+ * Low - 低风险
+ * Medium - 中风险
+ * High - 高风险
+ * Critical - 严重风险
+ */
+export type RiskLevel = "Low" | "Medium" | "High" | "Critical";
+/**
  * 风险处置（Risk Treatment）
  *
  * Avoiding - 避免
@@ -103,4 +112,18 @@ export interface CybersecurityRisk {
     riskValue?: string | number;
     riskTreatmentDecision?: RiskTreatment;
     riskTreatmentDescription?: string;
+}
+/**
+ * 风险因子（Risk Factor）
+ *
+ * @property {string} factor 风险因子
+ * @property {RiskLevel} severity 风险等级
+ * @property {ImpactRating} impact 风险影响等级
+ * @property {number} likelihood 风险发生概率
+ */
+export interface RiskFactor {
+    factor: string;
+    severity: RiskLevel;
+    impact: ImpactRating;
+    likelihood: number;
 }
