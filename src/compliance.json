@@ -1,0 +1,1060 @@
+[
+    {
+        "code": "RQ-05-01",
+        "contents": [
+            "The organization shall define a cybersecurity policy that includes:",
+            "a) acknowledgement of road vehicle cybersecurity risks; and",
+            "b) the executive management's commitment to manage the corresponding cybersecurity risks."
+        ],
+        "title": "要求：定义网络安全策略, 包括道路车辆网络安全风险的确认和管理层承诺",
+        "comment": "组织应定义网络安全策略, 包括: a) 确认道路车辆网络安全风险; b) 管理层承诺管理相应的网络安全风险。"
+    },
+    {
+        "code": "RQ-05-02",
+        "contents": [
+            "The organization shall establish and maintain rules and processes to:",
+            "a) enable the implementation of the requirements of this document; and",
+            "b) support the execution of the corresponding activities."
+        ],
+        "title": "要求：建立和维护规则和流程，以支持本文件要求的实施和相应活动的执行",
+        "comment": "组织应建立和维护规则和流程，以：\na) 使本文件的要求得以实施；以及\nb) 支持相应活动的执行。"
+    },
+    {
+        "code": "RQ-05-03",
+        "contents": [
+            "The organization shall assign and communicate the responsibilities and corresponding organizational authority to achieve and maintain cybersecurity."
+        ],
+        "title": "要求：分配并传达实现和维护网络安全的责任和相应的组织权限",
+        "comment": "组织应分配并传达实现和维护网络安全的责任和相应的组织权限。"
+    },
+    {
+        "code": "RQ-05-04",
+        "contents": [
+            "The organization shall provide the resources to address cybersecurity."
+        ],
+        "title": "要求：提供资源以解决网络安全问题",
+        "comment": "组织应提供资源以解决网络安全问题。"
+    },
+    {
+        "code": "RQ-05-05",
+        "contents": [
+            "The organization shall identify disciplines related to, or interacting with, cybersecurity and establish and maintain communication channels between those disciplines in order to:",
+            "a) determine of and how cybersecurity will be integrated into existing processes; and",
+            "b) coordinate the exchange of relevant information."
+        ],
+        "title": "要求：识别与网络安全相关或交互的学科，并建立和维护这些学科之间的沟通渠道",
+        "comment": "组织应识别与网络安全相关或交互的学科，并建立和维护这些学科之间的沟通渠道，以：\na) 确定网络安全将如何集成到现有流程中；以及\nb) 协调相关信息的交流。"
+    },
+    {
+        "code": "RQ-05-06",
+        "contents": [
+            "The organization shall foster and maintain a strong cybersecurity culture."
+        ],
+        "title": "要求：培养和维护强烈的网络安全文化",
+        "comment": "组织应培养和维护强烈的网络安全文化。"
+    },
+    {
+        "code": "RQ-05-07",
+        "contents": [
+            "The organization shall ensure that persons to which cybersecurity roles and responsibilities are assigned have the competences and awareness to fulfil these."
+        ],
+        "title": "要求：确保被分配网络安全角色和责任的人员具备履行这些职责的能力和意识",
+        "comment": "组织应确保被分配网络安全角色和责任的人员具备履行这些职责的能力和意识。"
+    },
+    {
+        "code": "RQ-05-08",
+        "contents": [
+            "The organization shall institute and maintain a continuous improvement process."
+        ],
+        "title": "要求：建立和维护持续改进过程",
+        "comment": "组织应建立和维护持续改进过程。"
+    },
+    {
+        "code": "RQ-05-09",
+        "contents": [
+            "The organization shall define the circumstances under which information sharing related to cybersecurity is required, permitted, or prohibited, internal or external to the organization."
+        ],
+        "title": "要求：定义组织内部或外部与网络安全相关的信息共享的要求、允许或禁止的情况",
+        "comment": "组织应定义组织内部或外部与网络安全相关的信息共享的要求、允许或禁止的情况。"
+    },
+    {
+        "code": "RC-05-10",
+        "contents": [
+            "The organization should align its information security management of the shared data with other parties in accordance with [RQ-05-09]."
+        ],
+        "title": "建议：根据[RQ-05-09]与其他方对齐共享数据的信息安全管理",
+        "comment": "组织应根据[RQ-05-09]与其他方对齐共享数据的信息安全管理。"
+    },
+    {
+        "code": "RQ-05-11",
+        "contents": [
+            "The organization shall institute and maintain a quality management system in accordance with International Standards, or equivalent, to support cybersecurity engineering, addressing:",
+            "a) change management;",
+            "b) documentation management;",
+            "c) configuration management; and",
+            "d) requirements management."
+        ],
+        "title": "要求：建立和维护符合国际标准的质量管理体系，以支持网络安全工程",
+        "comment": "组织应建立和维护符合国际标准或等效标准的质量管理体系，以支持网络安全工程，解决：\na) 变更管理；\nb) 文件管理；\nc) 配置管理；以及\nd) 需求管理。"
+    },
+    {
+        "code": "RQ-05-12",
+        "contents": [
+            "The configuration information required for maintaining cybersecurity of a product in the field shall remain available until the end of cybersecurity support for the product, in order to enable remedial actions."
+        ],
+        "title": "要求：产品在现场维护网络安全所需的配置信息应保持可用，直到产品的网络安全支持结束",
+        "comment": "产品在现场维护网络安全所需的配置信息应保持可用，直到产品的网络安全支持结束，以便能够采取补救措施。"
+    },
+    {
+        "code": "RC-05-13",
+        "contents": [
+            "A cybersecurity management system for the production processes should be established in order to support the activities of Clause 12."
+        ],
+        "title": "建议：为生产过程建立网络安全管理系统，以支持第12条的活动",
+        "comment": "应为生产过程建立网络安全管理系统，以支持第12条的活动。"
+    },
+    {
+        "code": "RQ-05-14",
+        "contents": [
+            "Tools that can influence the cybersecurity of an item or component shall be managed."
+        ],
+        "title": "要求：管理可能影响项目或组件网络安全的工具",
+        "comment": "应管理可能影响项目或组件网络安全的工具。"
+    },
+    {
+        "code": "RC-05-15",
+        "contents": [
+            "An appropriate environment to support remedial actions for cybersecurity incidents (see 13.3) should be reproducible until the end of cybersecurity support for the product."
+        ],
+        "title": "建议：支持网络安全事件补救措施的适当环境应可重现，直到产品的网络安全支持结束",
+        "comment": "支持网络安全事件补救措施的适当环境（见13.3）应可重现，直到产品的网络安全支持结束。"
+    },
+    {
+        "code": "RC-05-16",
+        "contents": [
+            "Work products should be managed in accordance with an information security management system."
+        ],
+        "title": "建议：应根据信息安全管理系统管理工作产品",
+        "comment": "应根据信息安全管理系统管理工作产品。"
+    },
+    {
+        "code": "RQ-05-17",
+        "contents": [
+            "A cybersecurity audit shall be performed independently to judge whether the organizational processes achieve the objectives of this document."
+        ],
+        "title": "要求：独立执行网络安全审计，以判断组织过程是否实现本文件的目标",
+        "comment": "应独立执行网络安全审计，以判断组织过程是否实现本文件的目标。"
+    },
+    {
+        "code": "RQ-06-01",
+        "contents": [
+            "The responsibilities regarding the project's cybersecurity activities shall be assigned and communicated in accordance with [RQ-05-03]."
+        ],
+        "title": "要求：根据[RQ-05-03]分配和传达项目网络安全活动的责任",
+        "comment": "应根据[RQ-05-03]分配和传达项目网络安全活动的责任。"
+    },
+    {
+        "code": "RQ-06-02",
+        "contents": [
+            "In order to decide cybersecurity activities needed for the item or component, the item or component shall be analysed to determine:",
+            "a) whether the item or component is cybersecurity relevant;",
+            "b) if the item or component is cybersecurity relevant, whether the item or component is new development or a reuse; and",
+            "c) whether tailoring in accordance with 6.4.3 is applied."
+        ],
+        "title": "要求：分析项目或组件以确定是否与网络安全相关、是否为新开发或重用，以及是否应用了裁剪",
+        "comment": "为了决定项目或组件所需的网络安全活动，应对项目或组件进行分析，以确定：\na) 项目或组件是否与网络安全相关；\nb) 如果项目或组件与网络安全相关，项目或组件是新开发还是重用；以及\nc) 是否应用了根据6.4.3的裁剪。"
+    },
+    {
+        "code": "RQ-06-03",
+        "contents": [
+            "The cybersecurity plan shall include the:",
+            "a) objective of an activity;",
+            "b) dependencies on other activities or information;",
+            "c) personnel responsible for performing an activity;",
+            "d) required resources for performing an activity;",
+            "e) starting point or end point, and the expected duration of an activity; and",
+            "f) identification of the work products to be produced."
+        ],
+        "title": "要求：网络安全计划应包括活动目标、依赖关系、负责人员、所需资源、时间和工作产品标识",
+        "comment": "网络安全计划应包括：\na) 活动目标；\nb) 对其他活动或信息的依赖关系；\nc) 负责执行活动的人员；\nd) 执行活动所需的资源；\ne) 活动的起点或终点，以及预期持续时间；以及\nf) 要生产的工作产品的标识。"
+    },
+    {
+        "code": "RQ-06-04",
+        "contents": [
+            "The responsibilities for developing and maintaining the cybersecurity plan, and for tracking the progress of the cybersecurity activities against the cybersecurity plan shall be assigned in accordance with [RQ-05-03] and [RQ-05-04]."
+        ],
+        "title": "要求：根据[RQ-05-03]和[RQ-05-04]分配开发和维护网络安全计划以及跟踪进度的责任",
+        "comment": "应根据[RQ-05-03]和[RQ-05-04]分配开发和维护网络安全计划以及跟踪网络安全活动相对于网络安全计划的进度的责任。"
+    },
+    {
+        "code": "RQ-06-05",
+        "contents": [
+            "The cybersecurity plan shall either be:",
+            "a) referenced in the project plan for the development; or",
+            "b) included in the project plan, such that the cybersecurity activities are distinguishable."
+        ],
+        "title": "要求：网络安全计划应在开发项目计划中引用，或包含在项目计划中以便区分网络安全活动",
+        "comment": "网络安全计划应：\na) 在开发项目计划中引用；或\nb) 包含在项目计划中，以便网络安全活动可区分。"
+    },
+    {
+        "code": "RQ-06-06",
+        "contents": [
+            "The cybersecurity plan shall specify the activities that are required for cybersecurity during the concept and product development phases in accordance with the relevant requirements of Clauses 9, 10, 11 and 15."
+        ],
+        "title": "要求：网络安全计划应根据第9、10、11和15条的相关要求，规定概念和产品开发阶段所需的网络安全活动",
+        "comment": "网络安全计划应根据第9、10、11和15条的相关要求，规定概念和产品开发阶段所需的网络安全活动。"
+    },
+    {
+        "code": "RQ-06-07",
+        "contents": [
+            "The cybersecurity plan shall be updated when a change or a refinement of the activities to be performed is identified."
+        ],
+        "title": "要求：当识别到要执行的活动的变更或细化时，应更新网络安全计划",
+        "comment": "当识别到要执行的活动的变更或细化时，应更新网络安全计划。"
+    },
+    {
+        "code": "PM-06-08",
+        "contents": [
+            "For threat scenarios of risk value 1 that are determined from an analysis in accordance with 15.8, conformity with 9.5, Clause 10 and Clause 11 may be omitted."
+        ],
+        "title": "许可：对于风险值为1的威胁场景，可省略第9.5节、第10条和第11条的符合性",
+        "comment": "对于根据15.8的分析确定的风险值为1的威胁场景，可省略第9.5节、第10条和第11条的符合性。"
+    },
+    {
+        "code": "RQ-06-09",
+        "contents": [
+            "The work products identified in the cybersecurity plan shall be updated and maintained for accuracy until and at the release for post-development."
+        ],
+        "title": "要求：网络安全计划中识别的工作产品应更新和维护，以确保准确性，直到并在发布后开发时",
+        "comment": "网络安全计划中识别的工作产品应更新和维护，以确保准确性，直到并在发布后开发时。"
+    },
+    {
+        "code": "RQ-06-10",
+        "contents": [
+            "If cybersecurity activities are distributed, customer and supplier shall each define a cybersecurity plan regarding their respective cybersecurity activities and interfaces in accordance with Clause 7."
+        ],
+        "title": "要求：如果网络安全活动是分布式的，客户和供应商应根据第7条各自定义网络安全计划",
+        "comment": "如果网络安全活动是分布式的，客户和供应商应根据第7条各自定义关于其各自网络安全活动和接口的网络安全计划。"
+    },
+    {
+        "code": "RQ-06-11",
+        "contents": [
+            "The cybersecurity plan shall be subject to configuration management and documentation management, in accordance with 5.4.4."
+        ],
+        "title": "要求：网络安全计划应根据5.4.4进行配置管理和文档管理",
+        "comment": "网络安全计划应根据5.4.4进行配置管理和文档管理。"
+    },
+    {
+        "code": "RQ-06-12",
+        "contents": [
+            "The work products identified in the cybersecurity plan shall be subject to configuration management, change management, requirements management, and documentation management, in accordance with 5.4.4."
+        ],
+        "title": "要求：网络安全计划中识别的工作产品应根据5.4.4进行配置管理、变更管理、需求管理和文档管理",
+        "comment": "网络安全计划中识别的工作产品应根据5.4.4进行配置管理、变更管理、需求管理和文档管理。"
+    },
+    {
+        "code": "PM-06-13",
+        "contents": [
+            "A cybersecurity activity may be tailored."
+        ],
+        "title": "许可：网络安全活动可以裁剪",
+        "comment": "网络安全活动可以裁剪。"
+    },
+    {
+        "code": "RQ-06-14",
+        "contents": [
+            "If a cybersecurity activity is tailored, then a rationale why the tailoring is adequate and sufficient to achieve the relevant objectives of this document shall be provided and reviewed."
+        ],
+        "title": "要求：如果网络安全活动被裁剪，应提供并审查为什么裁剪足以实现本文件相关目标的理由",
+        "comment": "如果网络安全活动被裁剪，应提供并审查为什么裁剪足以实现本文件相关目标的理由。"
+    },
+    {
+        "code": "RQ-06-15",
+        "contents": [
+            "A reuse analysis shall be carried out if an item or component has been developed and:",
+            "a) modifications are planned;",
+            "b) is planned to be reused in another operational environment; or",
+            "c) is planned to be reused without modification and there are relevant changes to the information concerning the item or component."
+        ],
+        "title": "要求：如果项目或组件已开发并计划修改、在其他运行环境中重用，或无修改重用但信息有相关变更，应进行重用分析",
+        "comment": "如果项目或组件已开发并：\na) 计划进行修改；\nb) 计划在其他运行环境中重用；或\nc) 计划无修改重用且有关项目或组件的信息有相关变更，则应进行重用分析。"
+    },
+    {
+        "code": "RQ-06-16",
+        "contents": [
+            "A reuse analysis of an item or component shall:",
+            "a) identify the modifications to the item or component and the modifications of its operational environment;",
+            "b) analyse the cybersecurity implications of the modifications, including the effects on the validity of cybersecurity claims and previously made assumptions;",
+            "c) identify the affected or missing work products; and",
+            "d) specify the cybersecurity activities necessary to conform with this document in the cybersecurity plan (see 6.4.2)."
+        ],
+        "title": "要求：项目或组件的重用分析应识别修改、分析网络安全影响、识别受影响或缺失的工作产品，并规定必要的网络安全活动",
+        "comment": "项目或组件的重用分析应：\na) 识别对项目或组件的修改及其运行环境的修改；\nb) 分析修改的网络安全影响，包括对网络安全声明的有效性和先前做出的假设的影响；\nc) 识别受影响或缺失的工作产品；以及\nd) 在网络安全计划中规定符合本文件所需的网络安全活动（见6.4.2）。"
+    },
+    {
+        "code": "RQ-06-17",
+        "contents": [
+            "A reuse analysis of a component shall evaluate whether:",
+            "a) the component is able to fulfil the allocated cybersecurity requirements from the item or component, in which it is to be integrated; and",
+            "b) the existing documentation is sufficient to support the integration into an item, or into another component."
+        ],
+        "title": "要求：组件的重用分析应评估组件是否能够满足分配的网络安全要求，以及现有文档是否足以支持集成",
+        "comment": "组件的重用分析应评估：\na) 组件是否能够满足将要集成的项目或组件分配的网络安全要求；以及\nb) 现有文档是否足以支持集成到项目或另一个组件中。"
+    },
+    {
+        "code": "RQ-06-18",
+        "contents": [
+            "Assumptions on the intended use and context, including the external interfaces, for a component developed out-of-context shall be documented in the corresponding work products."
+        ],
+        "title": "要求：对上下文外开发的组件的预期用途和上下文（包括外部接口）的假设应在相应的工作产品中记录",
+        "comment": "对上下文外开发的组件的预期用途和上下文（包括外部接口）的假设应在相应的工作产品中记录。"
+    },
+    {
+        "code": "RQ-06-19",
+        "contents": [
+            "For the development of a component out-of-context, the cybersecurity requirements shall be based on the assumptions of [RQ-06-18]."
+        ],
+        "title": "要求：对于上下文外开发的组件，网络安全要求应基于[RQ-06-18]的假设",
+        "comment": "对于上下文外开发的组件，网络安全要求应基于[RQ-06-18]的假设。"
+    },
+    {
+        "code": "RQ-06-20",
+        "contents": [
+            "For the integration of a component developed out-of-context, the cybersecurity claims and assumptions of [RQ-06-18] shall be validated."
+        ],
+        "title": "要求：对于上下文外开发的组件的集成，应验证[RQ-06-18]的网络安全声明和假设",
+        "comment": "对于上下文外开发的组件的集成，应验证[RQ-06-18]的网络安全声明和假设。"
+    },
+    {
+        "code": "RQ-06-21",
+        "contents": [
+            "When integrating an off-the-shelf component, the cybersecurity-relevant documentation shall be gathered and analysed to determine whether:",
+            "a) allocated cybersecurity requirements can be fulfilled;",
+            "b) the component is suitable for the specific application context of the intended use; and",
+            "c) existing documentation is sufficient to support the cybersecurity activities."
+        ],
+        "title": "要求：集成现成组件时，应收集和分析网络安全相关文档，以确定是否能满足分配的要求、是否适合特定应用上下文，以及文档是否充足",
+        "comment": "集成现成组件时，应收集和分析网络安全相关文档，以确定：\na) 分配的网络安全要求是否能得到满足；\nb) 组件是否适合预期用途的特定应用上下文；以及\nc) 现有文档是否足以支持网络安全活动。"
+    },
+    {
+        "code": "RQ-06-22",
+        "contents": [
+            "If the existing documentation is insufficient to support the integration of the off-the-shelf component, then the cybersecurity activities to conform with this document shall be identified and performed."
+        ],
+        "title": "要求：如果现有文档不足以支持现成组件的集成，应识别并执行符合本文件的网络安全活动",
+        "comment": "如果现有文档不足以支持现成组件的集成，应识别并执行符合本文件的网络安全活动。"
+    },
+    {
+        "code": "RQ-06-23",
+        "contents": [
+            "A cybersecurity case shall be created to provide the argument for the cybersecurity of the item or component, supported by work products."
+        ],
+        "title": "要求：创建网络安全案例，以提供支持项目或组件网络安全的论据，并由工作产品支持",
+        "comment": "应创建网络安全案例，以提供支持项目或组件网络安全的论据，并由工作产品支持。"
+    },
+    {
+        "code": "RQ-06-24",
+        "contents": [
+            "A decision whether to perform a cybersecurity assessment for an item or component shall be made supported by a rationale applying a risk-based approach."
+        ],
+        "title": "要求：是否对项目或组件执行网络安全评估的决定应基于应用风险方法的理由",
+        "comment": "是否对项目或组件执行网络安全评估的决定应基于应用风险方法的理由。"
+    },
+    {
+        "code": "RQ-06-25",
+        "contents": [
+            "The rationale of [RQ-06-24] shall be reviewed independently."
+        ],
+        "title": "要求：[RQ-06-24]的理由应独立审查",
+        "comment": "[RQ-06-24]的理由应独立审查。"
+    },
+    {
+        "code": "RQ-06-26",
+        "contents": [
+            "The cybersecurity assessment shall judge the cybersecurity of the item or component."
+        ],
+        "title": "要求：网络安全评估应判断项目或组件的网络安全",
+        "comment": "网络安全评估应判断项目或组件的网络安全。"
+    },
+    {
+        "code": "RQ-06-27",
+        "contents": [
+            "A person responsible to plan and perform independently a cybersecurity assessment shall be appointed in accordance with [RQ-06-01]."
+        ],
+        "title": "要求：根据[RQ-06-01]任命负责独立计划和执行网络安全评估的人员",
+        "comment": "应根据[RQ-06-01]任命负责独立计划和执行网络安全评估的人员。"
+    },
+    {
+        "code": "RQ-06-28",
+        "contents": [
+            "A person who carries out a cybersecurity assessment shall have:",
+            "a) access to the relevant information and tools; and",
+            "b) the cooperation of the personnel performing the cybersecurity activities."
+        ],
+        "title": "要求：执行网络安全评估的人员应能够访问相关信息和工具，并获得执行网络安全活动的人员的合作",
+        "comment": "执行网络安全评估的人员应具备：\na) 访问相关信息和工具的能力；以及\nb) 执行网络安全活动的人员的合作。"
+    },
+    {
+        "code": "PM-06-29",
+        "contents": [
+            "A cybersecurity assessment may be based on a judgement of whether the objectives of this document are achieved."
+        ],
+        "title": "许可：网络安全评估可以基于对本文件目标是否实现的判断",
+        "comment": "网络安全评估可以基于对本文件目标是否实现的判断。"
+    },
+    {
+        "code": "RQ-06-30",
+        "contents": [
+            "The scope of a cybersecurity assessment shall include:",
+            "a) the cybersecurity plan and all work products identified in the cybersecurity plan;",
+            "b) the treatment of the cybersecurity risks;",
+            "c) the appropriateness and effectiveness of implemented cybersecurity controls and cybersecurity activities performed for the project; and",
+            "d) the rationales, if provided, that demonstrate the achievement of the objectives of this document."
+        ],
+        "title": "要求：网络安全评估的范围应包括网络安全计划和所有工作产品、网络安全风险的处理、实施的控制和活动的适当性和有效性，以及证明目标实现的理由",
+        "comment": "网络安全评估的范围应包括：\na) 网络安全计划和网络安全计划中识别的所有工作产品；\nb) 网络安全风险的处理；\nc) 为项目实施的网络安全控制和执行的网络安全活动的适当性和有效性；以及\nd) （如提供）证明本文件目标实现的理由。"
+    },
+    {
+        "code": "RQ-06-31",
+        "contents": [
+            "A cybersecurity assessment report shall include a recommendation for acceptance, conditional acceptance, or rejection of the cybersecurity of the item or component."
+        ],
+        "title": "要求：网络安全评估报告应包括对项目或组件网络安全的接受、有条件接受或拒绝的建议",
+        "comment": "网络安全评估报告应包括对项目或组件网络安全的接受、有条件接受或拒绝的建议。"
+    },
+    {
+        "code": "RQ-06-32",
+        "contents": [
+            "If a recommendation for conditional acceptance in accordance with [RQ-06-31] is made, then the cybersecurity assessment report shall include the conditions for acceptance."
+        ],
+        "title": "要求：如果根据[RQ-06-31]提出有条件接受的建议，网络安全评估报告应包括接受条件",
+        "comment": "如果根据[RQ-06-31]提出有条件接受的建议，网络安全评估报告应包括接受条件。"
+    },
+    {
+        "code": "RQ-06-33",
+        "contents": [
+            "The following work products shall be available prior to the release for post-development:",
+            "a) the cybersecurity case [WP-06-02];",
+            "b) if applicable, the cybersecurity assessment report [WP-06-03]; and",
+            "c) the cybersecurity requirements for post-development [WP-10-02]."
+        ],
+        "title": "要求：发布后开发前应提供网络安全案例、网络安全评估报告（如适用）和后开发网络安全要求",
+        "comment": "发布后开发前应提供以下工作产品：\na) 网络安全案例[WP-06-02]；\nb) （如适用）网络安全评估报告[WP-06-03]；以及\nc) 后开发网络安全要求[WP-10-02]。"
+    },
+    {
+        "code": "RQ-06-34",
+        "contents": [
+            "The following conditions shall be fulfilled for the release for post-development of the item or component:",
+            "a) the argument for cybersecurity provided by the cybersecurity case is convincing;",
+            "b) the cybersecurity case is confirmed by the cybersecurity assessment, if applicable; and",
+            "c) the cybersecurity requirements for the post-development phases are accepted."
+        ],
+        "title": "要求：项目或组件发布后开发应满足网络安全案例提供的论据有说服力、网络安全案例得到确认（如适用），以及后开发阶段的网络安全要求被接受",
+        "comment": "项目或组件发布后开发应满足以下条件：\na) 网络安全案例提供的网络安全论据有说服力；\nb) （如适用）网络安全案例得到网络安全评估的确认；以及\nc) 后开发阶段的网络安全要求被接受。"
+    },
+    {
+        "code": "RQ-07-01",
+        "contents": [
+            "The capability of a candidate supplier to develop and, if applicable, perform post-development activities in accordance with this document shall be evaluated."
+        ],
+        "title": "要求：应评估候选供应商根据本文件开发和（如适用）执行后开发活动的能力",
+        "comment": "应评估候选供应商根据本文件开发和（如适用）执行后开发活动的能力。"
+    },
+    {
+        "code": "RC-07-02",
+        "contents": [
+            "To support a customer's evaluation of supplier capability, a supplier should provide a record of cybersecurity capability."
+        ],
+        "title": "建议：为支持客户评估供应商能力，供应商应提供网络安全能力记录",
+        "comment": "为支持客户评估供应商能力，供应商应提供网络安全能力记录。"
+    },
+    {
+        "code": "RQ-07-03",
+        "contents": [
+            "A request for quotation from a customer to a candidate supplier shall include:",
+            "a) a formal request to conform to this document;",
+            "b) the expectation that cybersecurity responsibilities will be taken on by the supplier in accordance with 7.4.3; and",
+            "c) the cybersecurity goals and/or set of cybersecurity requirements relevant to the item or component for which the supplier is quoting."
+        ],
+        "title": "要求：客户向候选供应商发出的报价请求应包括符合本文件的正式请求、供应商根据7.4.3承担网络安全责任的期望，以及与供应商报价的项目或组件相关的网络安全目标和/或网络安全要求集",
+        "comment": "客户向候选供应商发出的报价请求应包括：\na) 符合本文件的正式请求；\nb) 供应商根据7.4.3承担网络安全责任的期望；以及\nc) 与供应商报价的项目或组件相关的网络安全目标和/或网络安全要求集。"
+    },
+    {
+        "code": "RQ-07-04",
+        "contents": [
+            "A customer and a supplier shall specify the distributed cybersecurity activities in a cybersecurity interface agreement including:",
+            "a) appointment of customer's and supplier's points of contact regarding cybersecurity;",
+            "b) identification of cybersecurity activities that are to be performed by customer and supplier, respectively;",
+            "c) if applicable, a joint tailoring of cybersecurity activities in accordance with 6.4.3;",
+            "d) the information and the work products to be shared;",
+            "e) milestones regarding the distributed cybersecurity activities; and",
+            "f) definition of the end of cybersecurity support for the item or component."
+        ],
+        "title": "要求：客户和供应商应在网络安全接口协议中规定分布式网络安全活动，包括联系点任命、活动识别、联合裁剪（如适用）、信息和工作产品共享、里程碑和支持结束定义",
+        "comment": "客户和供应商应在网络安全接口协议中规定分布式网络安全活动，包括：\na) 任命客户和供应商的网络安全联系点；\nb) 识别客户和供应商各自应执行的网络安全活动；\nc) （如适用）根据6.4.3联合裁剪网络安全活动；\nd) 要共享的信息和工作产品；\ne) 关于分布式网络安全活动的里程碑；以及\nf) 项目或组件网络安全支持结束的定义。"
+    },
+    {
+        "code": "RC-07-05",
+        "contents": [
+            "The cybersecurity interface agreement should be mutually agreed upon between customer and supplier prior to the start of the distributed cybersecurity activities."
+        ],
+        "title": "建议：网络安全接口协议应在分布式网络安全活动开始前由客户和供应商相互约定",
+        "comment": "网络安全接口协议应在分布式网络安全活动开始前由客户和供应商相互约定。"
+    },
+    {
+        "code": "RQ-07-06",
+        "contents": [
+            "If there is an identified vulnerability to be managed in accordance with [RQ-08-07], the customer and supplier shall agree on actions and responsibility for those actions."
+        ],
+        "title": "要求：如果存在根据[RQ-08-07]需要管理的已识别漏洞，客户和供应商应就行动和责任达成一致",
+        "comment": "如果存在根据[RQ-08-07]需要管理的已识别漏洞，客户和供应商应就行动和责任达成一致。"
+    },
+    {
+        "code": "RQ-07-07",
+        "contents": [
+            "If requirements are unclear, not feasible, or conflict with other cybersecurity requirements or requirements from other disciplines, then customer and supplier shall each notify the other so that appropriate decisions and actions can be taken."
+        ],
+        "title": "要求：如果要求不明确、不可行或与其他网络安全要求或其他学科的要求冲突，客户和供应商应相互通知以便采取适当的决策和行动",
+        "comment": "如果要求不明确、不可行或与其他网络安全要求或其他学科的要求冲突，客户和供应商应相互通知以便采取适当的决策和行动。"
+    },
+    {
+        "code": "RC-07-08",
+        "contents": [
+            "Responsibilities should be specified in a responsibility assignment matrix."
+        ],
+        "title": "建议：责任应在责任分配矩阵中规定",
+        "comment": "责任应在责任分配矩阵中规定。"
+    },
+    {
+        "code": "RQ-08-01",
+        "contents": [
+            "Sources shall be selected for collection of cybersecurity information."
+        ],
+        "title": "要求：应选择网络安全信息收集的来源",
+        "comment": "应选择网络安全信息收集的来源。"
+    },
+    {
+        "code": "RQ-08-02",
+        "contents": [
+            "Triggers shall be defined and maintained for the triage of cybersecurity information."
+        ],
+        "title": "要求：应为网络安全信息的分类定义和维护触发条件",
+        "comment": "应为网络安全信息的分类定义和维护触发条件。"
+    },
+    {
+        "code": "RQ-08-03",
+        "contents": [
+            "Cybersecurity information shall be collected and triaged to determine if the cybersecurity information becomes one or more cybersecurity events."
+        ],
+        "title": "要求：应收集和分类网络安全信息，以确定其是否成为一个或多个网络安全事件",
+        "comment": "应收集和分类网络安全信息，以确定其是否成为一个或多个网络安全事件。"
+    },
+    {
+        "code": "RQ-08-04",
+        "contents": [
+            "A cybersecurity event shall be evaluated to identify weaknesses in an item and/or component."
+        ],
+        "title": "要求：应评估网络安全事件以识别项目和/或组件中的弱点",
+        "comment": "应评估网络安全事件以识别项目和/或组件中的弱点。"
+    },
+    {
+        "code": "RQ-08-05",
+        "contents": [
+            "Weaknesses shall be analysed to identify vulnerabilities."
+        ],
+        "title": "要求：应对弱点进行分析以识别漏洞",
+        "comment": "应对弱点进行分析以识别漏洞。"
+    },
+    {
+        "code": "RQ-08-06",
+        "contents": [
+            "A rationale shall be provided for a weakness that is not identified as a vulnerability."
+        ],
+        "title": "要求：应为未被识别为漏洞的弱点提供理由",
+        "comment": "应为未被识别为漏洞的弱点提供理由。"
+    },
+    {
+        "code": "RQ-08-07",
+        "contents": [
+            "Vulnerabilities shall be managed such that for each vulnerability:",
+            "a) the corresponding cybersecurity risks are assessed and treated in accordance with 15.9 such that no unreasonable risks remain; or",
+            "b) the vulnerability is eliminated by applying an available remediation independent of a TARA."
+        ],
+        "title": "要求：应对漏洞进行管理，确保每个漏洞的相应网络安全风险被评估和处理，或通过应用可用的补救措施消除漏洞",
+        "comment": "应对漏洞进行管理，确保每个漏洞：\na) 相应的网络安全风险按照15.9进行评估和处理，确保不存在不合理的风险；或\nb) 通过应用可用的补救措施（独立于TARA）消除漏洞。"
+    },
+    {
+        "code": "RQ-08-08",
+        "contents": [
+            "If a risk treatment decision in accordance with 15.9 necessitates cybersecurity incident response, then 13.3 shall be applied."
+        ],
+        "title": "要求：如果根据15.9的风险处理决策需要网络安全事件响应，则应应用13.3",
+        "comment": "如果根据15.9的风险处理决策需要网络安全事件响应，则应应用13.3。"
+    },
+    {
+        "code": "RQ-09-01",
+        "contents": [
+            "The following information on the item shall be identified:",
+            "a) item boundary;",
+            "b) item functions; and",
+            "c) preliminary architecture."
+        ],
+        "title": "要求：应识别项目的边界、功能和初步架构信息",
+        "comment": "应识别项目的以下信息：\na) 项目边界；\nb) 项目功能；以及\nc) 初步架构。"
+    },
+    {
+        "code": "RQ-09-02",
+        "contents": [
+            "Information about the operational environment of the item relevant to cybersecurity shall be described."
+        ],
+        "title": "要求：应描述与网络安全相关的项目运行环境信息",
+        "comment": "应描述与网络安全相关的项目运行环境信息。"
+    },
+    {
+        "code": "RQ-09-03",
+        "contents": [
+            "An analysis based on the item definition shall be performed that involves:",
+            "a) asset identification in accordance with 15.3;",
+            "b) threat scenario identification in accordance with 15.4;",
+            "c) impact rating in accordance with 15.5;",
+            "d) attack path analysis in accordance with 15.6;",
+            "e) attack feasibility rating in accordance with 15.7; and",
+            "f) risk value determination in accordance with 15.8."
+        ],
+        "title": "要求：应基于项目定义执行分析，包括资产识别、威胁场景识别、影响评级、攻击路径分析、攻击可行性评级和风险值确定",
+        "comment": "应基于项目定义执行分析，包括：\na) 根据15.3进行资产识别；\nb) 根据15.4进行威胁场景识别；\nc) 根据15.5进行影响评级；\nd) 根据15.6进行攻击路径分析；\ne) 根据15.7进行攻击可行性评级；以及\nf) 根据15.8进行风险值确定。"
+    },
+    {
+        "code": "RQ-09-04",
+        "contents": [
+            "Based on the results of [RQ-09-03], risk treatment options shall be determined for each threat scenario in accordance with 15.9."
+        ],
+        "title": "要求：基于[RQ-09-03]的结果，应为每个威胁场景根据15.9确定风险处理选项",
+        "comment": "基于[RQ-09-03]的结果，应为每个威胁场景根据15.9确定风险处理选项。"
+    },
+    {
+        "code": "RQ-09-05",
+        "contents": [
+            "If the risk treatment decision for a threat scenario includes reducing the risk, then one or more corresponding cybersecurity goals shall be specified."
+        ],
+        "title": "要求：如果威胁场景的风险处理决策包括降低风险，则应规定一个或多个相应的网络安全目标",
+        "comment": "如果威胁场景的风险处理决策包括降低风险，则应规定一个或多个相应的网络安全目标。"
+    },
+    {
+        "code": "RQ-09-06",
+        "contents": [
+            "If the risk treatment decision for a threat scenario includes:",
+            "a) sharing the risk; or",
+            "b) retaining the risk due to one or more assumptions used during the analysis of [RQ-09-03], then one or more corresponding cybersecurity claims shall be specified."
+        ],
+        "title": "要求：如果威胁场景的风险处理决策包括分担风险或因分析中使用的假设而保留风险，则应规定一个或多个相应的网络安全声明",
+        "comment": "如果威胁场景的风险处理决策包括：\na) 分担风险；或\nb) 因[RQ-09-03]分析过程中使用的一个或多个假设而保留风险，则应规定一个或多个相应的网络安全声明。"
+    },
+    {
+        "code": "RQ-09-07",
+        "contents": [
+            "A verification shall be performed to confirm:",
+            "a) correctness and completeness of the result of [RQ-09-03] with respect to the item definition;",
+            "b) completeness, correctness and consistency of the risk treatment decisions of [RQ-09-04] with respect to the results of [RQ-09-03];",
+            "c) completeness, correctness and consistency of the cybersecurity goals of [RQ-09-05] and of the cybersecurity claims of [RQ-09-06] with respect to the risk treatment decisions of [RQ-09-04]; and",
+            "d) consistency of all cybersecurity goals of [RQ-09-05] and cybersecurity claims of [RQ-09-06] of the item."
+        ],
+        "title": "要求：应执行验证以确认项目定义相关分析结果的正确性和完整性、风险处理决策的完整性、正确性和一致性、网络安全目标和声明的完整性、正确性和一致性，以及所有网络安全目标和声明的一致性",
+        "comment": "应执行验证以确认：\na) [RQ-09-03]结果相对于项目定义的正确性和完整性；\nb) [RQ-09-04]的风险处理决策相对于[RQ-09-03]结果的完整性、正确性和一致性；\nc) [RQ-09-05]的网络安全目标和[RQ-09-06]的网络安全声明相对于[RQ-09-04]风险处理决策的完整性、正确性和一致性；以及\nd) 项目的所有[RQ-09-05]网络安全目标和[RQ-09-06]网络安全声明的一致性。"
+    },
+    {
+        "code": "RQ-09-08",
+        "contents": [
+            "Technical and/or operational cybersecurity controls and their interactions to achieve the cybersecurity goals shall be described, taking into account:",
+            "a) dependencies between the functions of the item; and/or",
+            "b) cybersecurity claims."
+        ],
+        "title": "要求：应描述实现网络安全目标的技术和/或运营网络安全控制及其相互作用，同时考虑项目功能之间的依赖关系和/或网络安全声明",
+        "comment": "应描述实现网络安全目标的技术和/或运营网络安全控制及其相互作用，同时考虑：\na) 项目功能之间的依赖关系；和/或\nb) 网络安全声明。"
+    },
+    {
+        "code": "RQ-09-09",
+        "contents": [
+            "Cybersecurity requirements of the item and requirements on the operational environment shall be defined for the cybersecurity goals in accordance with the description of [RQ-09-08]."
+        ],
+        "title": "要求：应根据[RQ-09-08]的描述，为网络安全目标定义项目的网络安全要求和对运行环境的要求",
+        "comment": "应根据[RQ-09-08]的描述，为网络安全目标定义项目的网络安全要求和对运行环境的要求。"
+    },
+    {
+        "code": "RQ-09-10",
+        "contents": [
+            "The cybersecurity requirements shall be allocated to the item, and if applicable to one or more of its components."
+        ],
+        "title": "要求：网络安全要求应分配给项目，并在适用时分配给其一个或多个组件",
+        "comment": "网络安全要求应分配给项目，并在适用时分配给其一个或多个组件。"
+    },
+    {
+        "code": "RQ-09-11",
+        "contents": [
+            "The results of [RQ-09-08], [RQ-09-09] and [RQ-09-10] shall be verified to confirm:",
+            "a) completeness, correctness, and consistency with respect to cybersecurity goals; and",
+            "b) consistency with respect to cybersecurity claims."
+        ],
+        "title": "要求：应对[RQ-09-08]、[RQ-09-09]和[RQ-09-10]的结果进行验证，以确认其相对于网络安全目标的完整性、正确性和一致性，以及相对于网络安全声明的一致性",
+        "comment": "应对[RQ-09-08]、[RQ-09-09]和[RQ-09-10]的结果进行验证，以确认：\na) 相对于网络安全目标的完整性、正确性和一致性；以及\nb) 相对于网络安全声明的一致性。"
+    },
+    {
+        "code": "RQ-10-01",
+        "contents": [
+            "Cybersecurity specifications shall be defined based on:",
+            "a) cybersecurity specifications from higher levels of architectural abstraction;",
+            "b) cybersecurity controls selected for implementation, if applicable; and",
+            "c) existing architectural design, if applicable."
+        ],
+        "title": "要求：网络安全规范应基于更高层次的架构抽象的网络安全规范、为实施选择的网络安全控制（如适用）和现有架构设计（如适用）来定义",
+        "comment": "网络安全规范应基于以下内容来定义：\na) 更高层次的架构抽象的网络安全规范；\nb) 为实施选择的网络安全控制（如适用）；以及\nc) 现有架构设计（如适用）。"
+    },
+    {
+        "code": "RQ-10-02",
+        "contents": [
+            "The defined cybersecurity requirements shall be allocated to components of the architectural design."
+        ],
+        "title": "要求：已定义的网络安全要求应分配给架构设计的组件",
+        "comment": "已定义的网络安全要求应分配给架构设计的组件。"
+    },
+    {
+        "code": "RQ-10-03",
+        "contents": [
+            "Procedures to ensure cybersecurity after the development of the component shall be specified, if applicable."
+        ],
+        "title": "要求：应规定确保组件开发后网络安全的程序（如适用）",
+        "comment": "应规定确保组件开发后网络安全的程序（如适用）。"
+    },
+    {
+        "code": "RQ-10-04",
+        "contents": [
+            "If design, modelling or programming notations or languages are used for the cybersecurity specifications or their implementation, the following shall be considered when selecting such a notation or language:",
+            "a) an unambiguous and comprehensible definition in both syntax and semantics;",
+            "b) support for achievement of modularity, abstraction and encapsulation;",
+            "c) support for the use of structured constructs;",
+            "d) support for the use of secure design and implementation techniques;",
+            "e) ability to integrate already existing components; and",
+            "f) resilience of the language against vulnerabilities due to its improper use."
+        ],
+        "title": "要求：如果使用设计、建模或编程符号或语言进行网络安全规范或其实施，选择时应考虑语法和语义的明确可理解定义、对模块化和封装的支持、对结构化构造的支持、对安全设计和实施技术的支持、集成现有组件的能力，以及语言对不当使用导致漏洞的弹性",
+        "comment": "如果使用设计、建模或编程符号或语言进行网络安全规范或其实施，选择时应考虑：\na) 语法和语义的明确可理解定义；\nb) 对实现模块化、抽象和封装的支持；\nc) 对使用结构化构造的支持；\nd) 对使用安全设计和实施技术的支持；\ne) 集成现有组件的能力；以及\nf) 语言对因不当使用而导致漏洞的弹性。"
+    },
+    {
+        "code": "RQ-10-05",
+        "contents": [
+            "Criteria (see [RQ-10-04]) for suitable design, modelling or programming languages for cybersecurity that are not addressed by the language itself shall be covered by design, modelling and coding guidelines, or by the development environment."
+        ],
+        "title": "要求：语言本身未解决的适合网络安全的设计、建模或编程语言的标准（见[RQ-10-04]）应由设计、建模和编码指南或开发环境涵盖",
+        "comment": "语言本身未解决的适合网络安全的设计、建模或编程语言的标准（见[RQ-10-04]）应由设计、建模和编码指南或开发环境涵盖。"
+    },
+    {
+        "code": "RC-10-06",
+        "contents": [
+            "Established and trusted design and implementation principles should be applied to avoid or minimize the introduction of weaknesses."
+        ],
+        "title": "建议：应应用已建立和可信的设计与实施原则，以避免或最小化弱点的引入",
+        "comment": "应应用已建立和可信的设计与实施原则，以避免或最小化弱点的引入。"
+    },
+    {
+        "code": "RQ-10-07",
+        "contents": [
+            "The architectural design defined in [RQ-10-01] shall be analysed to identify weaknesses."
+        ],
+        "title": "要求：应对[RQ-10-01]中定义的架构设计进行分析以识别弱点",
+        "comment": "应对[RQ-10-01]中定义的架构设计进行分析以识别弱点。"
+    },
+    {
+        "code": "RQ-10-08",
+        "contents": [
+            "The defined cybersecurity specifications shall be verified to ensure completeness, correctness, and consistency."
+        ],
+        "title": "要求：应对已定义的网络安全规范进行验证，以确保其完整性、正确性和一致性",
+        "comment": "应对已定义的网络安全规范进行验证，以确保其完整性、正确性和一致性。"
+    },
+    {
+        "code": "RQ-10-09",
+        "contents": [
+            "Integration and verification activities shall verify that the implementation and integration of components conform to the cybersecurity specifications."
+        ],
+        "title": "要求：集成和验证活动应验证组件的实施和集成是否符合网络安全规范",
+        "comment": "集成和验证活动应验证组件的实施和集成是否符合网络安全规范。"
+    },
+    {
+        "code": "RQ-10-10",
+        "contents": [
+            "The integration and verification activities of [RQ-10-09] shall be specified considering:",
+            "a) the defined cybersecurity specifications;",
+            "b) configuration intended for series production, if applicable;",
+            "c) sufficient capability to support the functionality specified in the defined cybersecurity specifications; and",
+            "d) conformity with the modelling, design and coding guidelines of [RQ-10-05], if applicable."
+        ],
+        "title": "要求：应在考虑已定义的网络安全规范、系列生产的配置（如适用）、支持功能的足够能力以及与建模、设计和编码指南的一致性（如适用）的情况下，规定[RQ-10-09]的集成和验证活动",
+        "comment": "应在考虑以下因素的情况下，规定[RQ-10-09]的集成和验证活动：\na) 已定义的网络安全规范；\nb) 系列生产的配置（如适用）；\nc) 支持已定义网络安全规范中规定功能的足够能力；以及\nd) 与[RQ-10-05]的建模、设计和编码指南的一致性（如适用）。"
+    },
+    {
+        "code": "RQ-10-11",
+        "contents": [
+            "If verification by testing is adopted, test coverage shall be evaluated using defined test coverage metrics to determine sufficiency of the test activities."
+        ],
+        "title": "要求：如果采用测试进行验证，应使用已定义的测试覆盖率指标评估测试覆盖率，以确定测试活动的充分性",
+        "comment": "如果采用测试进行验证，应使用已定义的测试覆盖率指标评估测试覆盖率，以确定测试活动的充分性。"
+    },
+    {
+        "code": "RC-10-12",
+        "contents": [
+            "Testing should be performed in order to confirm that unidentified weaknesses and vulnerabilities remaining in the component are minimized."
+        ],
+        "title": "建议：应进行测试以确认组件中剩余的未识别弱点和漏洞已被最小化",
+        "comment": "应进行测试以确认组件中剩余的未识别弱点和漏洞已被最小化。"
+    },
+    {
+        "code": "RQ-10-13",
+        "contents": [
+            "If testing in accordance with [RC-10-12] is not performed, then a rationale shall be provided."
+        ],
+        "title": "要求：如果未按照[RC-10-12]进行测试，则应提供理由",
+        "comment": "如果未按照[RC-10-12]进行测试，则应提供理由。"
+    },
+    {
+        "code": "RQ-11-01",
+        "contents": [
+            "Validation activities at the vehicle level for the item considering the configurations for series production shall confirm:",
+            "a) adequacy of the cybersecurity goals with respect to the threat scenarios and corresponding risk;",
+            "b) achievement of the cybersecurity goals of the item;",
+            "c) validity of the cybersecurity claims; and",
+            "d) validity of the requirements on the operational environment, if applicable."
+        ],
+        "title": "要求：考虑系列生产配置的项目在车辆级别的验证活动应确认网络安全目标的充分性、网络安全目标的实现、网络安全声明的有效性以及对运行环境要求的有效性（如适用）",
+        "comment": "考虑系列生产配置的项目在车辆级别的验证活动应确认：\na) 网络安全目标相对于威胁场景和相应风险的充分性；\nb) 项目网络安全目标的实现；\nc) 网络安全声明的有效性；以及\nd) 对运行环境要求的有效性（如适用）。"
+    },
+    {
+        "code": "RQ-11-02",
+        "contents": [
+            "A rationale for the selection of validation activities shall be provided."
+        ],
+        "title": "要求：应为验证活动的选择提供理由",
+        "comment": "应为验证活动的选择提供理由。"
+    },
+    {
+        "code": "RQ-12-01",
+        "contents": [
+            "A production control plan shall be created that applies the cybersecurity requirements for post-development."
+        ],
+        "title": "要求：应创建应用后开发网络安全要求的生产控制计划",
+        "comment": "应创建应用后开发网络安全要求的生产控制计划。"
+    },
+    {
+        "code": "RQ-12-02",
+        "contents": [
+            "The production control plan shall include:",
+            "a) sequence of steps that apply the cybersecurity requirements for post-development;",
+            "b) production tools and equipment;",
+            "c) cybersecurity controls to prevent unauthorized alteration during production; and",
+            "d) methods to confirm that the cybersecurity requirements for post-development are met."
+        ],
+        "title": "要求：生产控制计划应包括应用后开发网络安全要求的步骤序列、生产工具和设备、防止生产过程中未授权修改的网络安全控制，以及确认满足后开发网络安全要求的方法",
+        "comment": "生产控制计划应包括：\na) 应用后开发网络安全要求的步骤序列；\nb) 生产工具和设备；\nc) 防止生产过程中未授权修改的网络安全控制；以及\nd) 确认满足后开发网络安全要求的方法。"
+    },
+    {
+        "code": "RQ-12-03",
+        "contents": [
+            "The production control plan shall be implemented."
+        ],
+        "title": "要求：生产控制计划应被实施",
+        "comment": "生产控制计划应被实施。"
+    },
+    {
+        "code": "RQ-13-01",
+        "contents": [
+            "For each cybersecurity incident, a cybersecurity incident response plan shall be created that includes:",
+            "a) remedial actions;",
+            "b) a communication plan;",
+            "c) assigned responsibilities for the remedial actions;",
+            "d) a procedure for recording new cybersecurity information relevant to the cybersecurity incident;",
+            "e) a method for determining progress;",
+            "f) criteria for closure of the cybersecurity incident response; and",
+            "g) actions for the closure."
+        ],
+        "title": "要求：对于每个网络安全事件，应创建网络安全事件响应计划，包括补救行动、沟通计划、责任分配、信息记录程序、进展确定方法、响应关闭标准和关闭行动",
+        "comment": "对于每个网络安全事件，应创建网络安全事件响应计划，包括：\na) 补救行动；\nb) 沟通计划；\nc) 补救行动的责任分配；\nd) 记录与网络安全事件相关的新网络安全信息的程序；\ne) 确定进展的方法；\nf) 网络安全事件响应关闭的标准；以及\ng) 关闭行动。"
+    },
+    {
+        "code": "RQ-13-02",
+        "contents": [
+            "The cybersecurity incident response plan shall be implemented."
+        ],
+        "title": "要求：网络安全事件响应计划应被实施",
+        "comment": "网络安全事件响应计划应被实施。"
+    },
+    {
+        "code": "RQ-13-03",
+        "contents": [
+            "Updates and update-related capabilities within the vehicle shall be developed in accordance with this document."
+        ],
+        "title": "要求：车辆内的更新和与更新相关的能力应根据本文件进行开发",
+        "comment": "车辆内的更新和与更新相关的能力应根据本文件进行开发。"
+    },
+    {
+        "code": "RQ-14-01",
+        "contents": [
+            "A procedure shall be created to communicate to customers when an organization decides to end cybersecurity support for an item or component."
+        ],
+        "title": "要求：应创建程序，当组织决定结束对项目或组件的网络安全支持时与客户沟通",
+        "comment": "应创建程序，当组织决定结束对项目或组件的网络安全支持时与客户沟通。"
+    },
+    {
+        "code": "RQ-14-02",
+        "contents": [
+            "The cybersecurity requirements for post-development with regard to decommissioning shall be made available."
+        ],
+        "title": "要求：应提供与退役相关的后开发网络安全要求",
+        "comment": "应提供与退役相关的后开发网络安全要求。"
+    },
+    {
+        "code": "RQ-15-01",
+        "contents": [
+            "Damage scenarios shall be identified."
+        ],
+        "title": "要求：应识别损坏场景",
+        "comment": "应识别损坏场景。"
+    },
+    {
+        "code": "RQ-15-02",
+        "contents": [
+            "Assets with cybersecurity properties whose compromise leads to a damage scenario shall be identified."
+        ],
+        "title": "要求：应识别具有网络安全属性且其损害会导致损坏场景的资产",
+        "comment": "应识别具有网络安全属性且其损害会导致损坏场景的资产。"
+    },
+    {
+        "code": "RQ-15-03",
+        "contents": [
+            "Threat scenarios shall be identified and include:",
+            "- targeted asset;",
+            "- compromised cybersecurity property of the asset; and",
+            "- cause of compromise of the cybersecurity property."
+        ],
+        "title": "要求：应识别威胁场景，包括目标资产、资产的网络安全属性损害以及网络安全属性损害的原因",
+        "comment": "应识别威胁场景，包括：\n- 目标资产；\n- 资产的网络安全属性损害；以及\n- 网络安全属性损害的原因。"
+    },
+    {
+        "code": "RQ-15-04",
+        "contents": [
+            "For each threat scenario, the impact category shall be determined."
+        ],
+        "title": "要求：应为每个威胁场景确定影响类别",
+        "comment": "应为每个威胁场景确定影响类别。"
+    },
+    {
+        "code": "RQ-15-05",
+        "contents": [
+            "For each threat scenario, the impact rating shall be determined for each impact category based on the severity of the damage scenario."
+        ],
+        "title": "要求：应为每个威胁场景根据损坏场景的严重程度为每个影响类别确定影响评级",
+        "comment": "应为每个威胁场景根据损坏场景的严重程度为每个影响类别确定影响评级。"
+    },
+    {
+        "code": "PM-15-07",
+        "contents": [
+            "If a damage scenario results in an impact rating and an argument can be made that every impact of another impact category is considered less critical, then further analysis for that other impact category may be omitted."
+        ],
+        "title": "许可：如果损坏场景导致影响评级，并且可以论证另一个影响类别的所有影响都被认为不太关键，则可以省略对该其他影响类别的进一步分析",
+        "comment": "如果损坏场景导致影响评级，并且可以论证另一个影响类别的所有影响都被认为不太关键，则可以省略对该其他影响类别的进一步分析。"
+    },
+    {
+        "code": "RQ-15-08",
+        "contents": [
+            "The threat scenarios shall be analysed to identify attack paths."
+        ],
+        "title": "要求：应对威胁场景进行分析以识别攻击路径",
+        "comment": "应对威胁场景进行分析以识别攻击路径。"
+    },
+    {
+        "code": "RQ-15-09",
+        "contents": [
+            "An attack path shall be associated with the threat scenarios that can be realized by the attack path."
+        ],
+        "title": "要求：攻击路径应与可通过该攻击路径实现的威胁场景相关联",
+        "comment": "攻击路径应与可通过该攻击路径实现的威胁场景相关联。"
+    },
+    {
+        "code": "RQ-15-10",
+        "contents": [
+            "For each attack path, the attack feasibility rating shall be determined as described in Table 1."
+        ],
+        "title": "要求：应为每个攻击路径按照表1所述确定攻击可行性评级",
+        "comment": "应为每个攻击路径按照表1所述确定攻击可行性评级。"
+    },
+    {
+        "code": "RC-15-11",
+        "contents": [
+            "The attack feasibility rating method should be defined based on one of the following approaches:",
+            "a) attack potential-based approach;",
+            "b) CVSS-based approach; or",
+            "c) attack vector-based approach."
+        ],
+        "title": "建议：攻击可行性评级方法应基于攻击潜力基础方法、CVSS基础方法或攻击向量基础方法之一来定义",
+        "comment": "攻击可行性评级方法应基于以下方法之一来定义：\na) 攻击潜力基础方法；\nb) CVSS基础方法；或\nc) 攻击向量基础方法。"
+    },
+    {
+        "code": "RC-15-12",
+        "contents": [
+            "If an attack potential-based approach is used, the attack feasibility rating should be determined based on core factors including:",
+            "a) elapsed time;",
+            "b) specialist expertise;",
+            "c) knowledge of the item or component;",
+            "d) window of opportunity; and",
+            "e) equipment."
+        ],
+        "title": "建议：如果使用攻击潜力基础方法，攻击可行性评级应基于包括耗时、专业知识、项目或组件知识、机会窗口和设备在内的核心因素来确定",
+        "comment": "如果使用攻击潜力基础方法，攻击可行性评级应基于以下核心因素来确定：\na) 耗时；\nb) 专业知识；\nc) 项目或组件知识；\nd) 机会窗口；以及\ne) 设备。"
+    },
+    {
+        "code": "RC-15-13",
+        "contents": [
+            "If a CVSS-based approach is used, the attack feasibility rating should be determined based on the exploitability metrics of the base metric group, including:",
+            "a) attack vector;",
+            "b) attack complexity;",
+            "c) privileges required; and",
+            "d) user interaction."
+        ],
+        "title": "建议：如果使用CVSS基础方法，攻击可行性评级应基于基础指标组的可利用性指标来确定，包括攻击向量、攻击复杂度、所需权限和用户交互",
+        "comment": "如果使用CVSS基础方法，攻击可行性评级应基于基础指标组的可利用性指标来确定，包括：\na) 攻击向量；\nb) 攻击复杂度；\nc) 所需权限；以及\nd) 用户交互。"
+    },
+    {
+        "code": "RC-15-14",
+        "contents": [
+            "If an attack vector-based approach is used, the attack feasibility rating should be determined based on evaluating the predominant attack vector (cf. CVSS [24] 2.1.1) of the attack path."
+        ],
+        "title": "建议：如果使用攻击向量基础方法，攻击可行性评级应基于评估攻击路径的主要攻击向量（参见CVSS [24] 2.1.1）来确定",
+        "comment": "如果使用攻击向量基础方法，攻击可行性评级应基于评估攻击路径的主要攻击向量（参见CVSS [24] 2.1.1）来确定。"
+    },
+    {
+        "code": "RQ-15-15",
+        "contents": [
+            "For each threat scenario the risk value shall be determined from the impact of the associated damage scenarios and the attack feasibility of the associated attack paths."
+        ],
+        "title": "要求：应为每个威胁场景根据相关损坏场景的影响和相关攻击路径的攻击可行性确定风险值",
+        "comment": "应为每个威胁场景根据相关损坏场景的影响和相关攻击路径的攻击可行性确定风险值。"
+    },
+    {
+        "code": "RQ-15-16",
+        "contents": [
+            "The risk value of a threat scenario shall be a value between (and including) 1 and 5, where a value of 1 represents minimal risk."
+        ],
+        "title": "要求：威胁场景的风险值应为1到5之间（包括1和5）的值，其中1表示最小风险",
+        "comment": "威胁场景的风险值应为1到5之间（包括1和5）的值，其中1表示最小风险。"
+    },
+    {
+        "code": "RQ-15-17",
+        "contents": [
+            "For each threat scenario, considering its risk values, one or more of the following risk treatment option(s) shall be determined:",
+            "a) avoiding the risk;",
+            "b) reducing the risk;",
+            "c) sharing the risk; or",
+            "d) retaining the risk."
+        ],
+        "title": "要求：应为每个威胁场景，考虑其风险值，确定以下一种或多种风险处理选项：避免风险、降低风险、分担风险或保留风险",
+        "comment": "应为每个威胁场景，考虑其风险值，确定以下一种或多种风险处理选项：\na) 避免风险；\nb) 降低风险；\nc) 分担风险；或\nd) 保留风险。"
+    }
+]
